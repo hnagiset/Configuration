@@ -34,6 +34,9 @@ link_file "$REPO_DIR"/vim-rsi                      "$HOME"/.vim/pack/vim-rsi/sta
 link_file "$REPO_DIR"/vim-gnupg                    "$HOME"/.vim/pack/vim-gnupg/start/vim-gnupg
 link_file "$REPO_DIR"/verilog_systemverilog.vim    "$HOME"/.vim/pack/verilog_systemverilog.vim/start/verilog_systemverilog.vim
 
+# Containers
+link_file "$SCRIPT_DIR"/.config/containers/containers.conf "$XDG_CONFIG_HOME"/containers/containers.conf
+
 # Command Line
 link_file "$SCRIPT_DIR"/.bashrc                    "$HOME"/.bashrc
 link_file "$SCRIPT_DIR"/.bash_profile              "$HOME"/.bash_profile
