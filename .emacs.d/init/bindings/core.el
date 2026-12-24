@@ -22,7 +22,7 @@
 
 (defun /init/bindings/core/delete-buffer ()
   (interactive)
-  (kill-this-buffer)
+  (kill-buffer (current-buffer))
   (when (> (count-windows) 1)
     (delete-window)))
 

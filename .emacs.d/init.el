@@ -26,6 +26,10 @@
                            ("melpa" . "https://stable.melpa.org/packages/")
                            ("melpa-devel" . "https://melpa.org/packages/")))
   (require 'package)
+
+  (add-to-list 'package-pinned-packages
+               '(evil . "melpa-devel"))
+
   ;;(setq gnutls-algorithm-priority "NORMAL:-VERS-TLS1.3")
   (package-initialize)
 
